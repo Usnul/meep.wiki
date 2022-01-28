@@ -39,7 +39,7 @@ engine.entityManager.addSystem(new SimpleGravitySystem());
 ```
 
 And finally you would create, say a box that is affected by gravity like so:
-```
+```js
 new EntityBuilder()
    .add(Mesh.fromJSON({
       url:"/my/assets/box.gltf"
